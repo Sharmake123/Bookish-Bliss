@@ -1,0 +1,13 @@
+# Ignore dependency folders
+node_modules/
+
+# Ignore the database folder (CRITICAL FIX)
+data/
+
+# Ignore environment variables (SECURITY FIX)
+.env
+Server/.env
+client/.env
+
+# Ignore system files
+.DS_Store
